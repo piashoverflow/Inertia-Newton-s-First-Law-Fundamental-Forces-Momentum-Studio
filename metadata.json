@@ -1,0 +1,6 @@
+{
+  "name": "Inertia, Newton's First Law, Fundamental Forces & Momentum Studio",
+  "description": "Interactive high-contrast physics simulation studio exploring inertia, Newton's First Law, the four fundamental forces across cosmic-to-nuclear scales, and linear momentum (p = mv) in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
